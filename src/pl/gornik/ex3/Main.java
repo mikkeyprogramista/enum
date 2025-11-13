@@ -69,5 +69,9 @@ public class Main {
                     pesel);
             persons.add(newPerson);
         } while (true);
+
+        for (Person person : persons) {
+            System.out.println(person);
+        }
     }
 }
